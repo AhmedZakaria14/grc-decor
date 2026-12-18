@@ -1,9 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://grc-decor.com/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-  </url>
+  <image:image><image:loc>https://grc-decor.com/assets/grc/project-main.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-02.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-03.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-04.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-05.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-06.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-07.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-08.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-09.webp?v=20260908-2</image:loc></image:image>
+<image:image><image:loc>https://grc-decor.com/assets/grc/project-10.webp?v=20260908-2</image:loc></image:image></url>
 </urlset>
 
