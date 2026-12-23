@@ -1,0 +1,22 @@
+body { font-family: 'IBM Plex Sans Arabic', Tahoma, sans-serif; }
+.nav a, .brand, .btn, .eyebrow, .feature h3, .title, .hero h1 { letter-spacing: normal; }
+.nav .nav-links { gap: clamp(.7rem, 2vw, 1.65rem); }
+.hero { min-height: clamp(35rem, 82svh, 54rem); }
+.hero-bg { object-position: 50% 43%; }
+.hero h1 { max-width: 16ch; margin-inline: auto; font-size: clamp(2.45rem, 6vw, 5.25rem); line-height: 1.16; text-wrap: balance; }
+.hero p { text-wrap: pretty; max-width: 54ch; margin-inline: auto; }
+.section { padding-block: clamp(3.25rem, 7vw, 6rem); scroll-margin-top: 5rem; }
+.title { font-size: clamp(1.9rem, 4.5vw, 3.5rem); line-height: 1.25; text-wrap: balance; }
+.lead, .copy { max-width: 58ch; }
+.intro .lead { margin-inline: auto; }
+.feature { border-radius: .85rem; }
+.gallery-item img { filter: none; }
+.home-journal { border-block: 1px solid #e1ddd0; background: #f4f1ea; }
+.home-journal header { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: .75rem; margin-block-end: 1.25rem; }
+.home-journal .title { margin: 0; }
+.home-journal .card-copy h3 { margin: 0 0 .4rem; }
+.home-journal a:hover { text-decoration: underline; }
+@media (max-width: 620px) {
+  .hero { min-height: 36rem; }
+  .home-journal header { align-items: start; }
+}

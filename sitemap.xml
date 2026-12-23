@@ -1,18 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://grc-decor.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  <image:image><image:loc>https://grc-decor.com/assets/grc/project-main.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-02.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-03.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-04.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-05.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-06.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-07.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-08.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-09.webp?v=20260908-2</image:loc></image:image>
-<image:image><image:loc>https://grc-decor.com/assets/grc/project-10.webp?v=20260908-2</image:loc></image:image></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://grc-decor.com/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-06.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-03.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-02.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-05.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-04.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-10.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-09.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-08.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-main.webp</image:loc></image:image>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-07.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/</loc><lastmod>2026-12-23</lastmod>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-facades/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-06.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/what-is-grc/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-03.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/exterior-grc-decor/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-02.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-facade-installation/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-05.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-price-per-meter/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-04.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-villa-facades/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-10.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-window-trims/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-09.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-cornices/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-08.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-panels/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-main.webp</image:loc></image:image>
+  </url>
+  <url><loc>https://grc-decor.com/blog/grc-vs-natural-stone/</loc><lastmod>2026-12-23</lastmod>
+    <image:image><image:loc>https://grc-decor.com/assets/grc/responsive/project-07.webp</image:loc></image:image>
+  </url>
 </urlset>
-
