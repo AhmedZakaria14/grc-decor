@@ -1,6 +1,5 @@
 body { font-family: 'IBM Plex Sans Arabic', Tahoma, sans-serif; }
-.nav a, .brand, .btn, .eyebrow, .feature h3, .title, .hero h1 { letter-spacing: normal; }
-.nav .nav-links { gap: clamp(.7rem, 2vw, 1.65rem); }
+.btn, .eyebrow, .feature h3, .title, .hero h1 { letter-spacing: normal; }
 .hero { min-height: clamp(35rem, 82svh, 54rem); }
 .hero-bg { object-position: 50% 43%; }
 .hero h1 { max-width: 16ch; margin-inline: auto; font-size: clamp(2.45rem, 6vw, 5.25rem); line-height: 1.16; text-wrap: balance; }
