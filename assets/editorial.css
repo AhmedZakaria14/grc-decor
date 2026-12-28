@@ -82,3 +82,13 @@ th { background: #e7ebdf; }
 .post-contact div { display: flex; flex-wrap: wrap; gap: .75rem; }
 .post-contact a { display: inline-block; padding: .65rem 1rem; border-radius: .5rem; background: #30281c; color: #fff; text-decoration: none; }
 .post-contact a:hover, .post-contact a:focus-visible { text-decoration: underline; }
+
+.post-head .article-title-phone {
+  display: block;
+  width: fit-content;
+  margin-block-start: .55rem;
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #654c29;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
