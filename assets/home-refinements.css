@@ -19,3 +19,12 @@ body { font-family: 'IBM Plex Sans Arabic', Tahoma, sans-serif; }
   .hero { min-height: 36rem; }
   .home-journal header { align-items: start; }
 }
+
+.grc-services { background: #f4f1ea; border-block: 1px solid #e1ddd0; }
+.grc-services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; }
+.grc-services-grid article { padding: clamp(1.25rem, 3vw, 2rem); background: #fff; border: 1px solid #e1ddd0; border-radius: 1rem; }
+.grc-services-grid h3, .grc-process h3 { margin-block: 0 .65rem; font-size: 1.35rem; }
+.grc-services-grid p { margin-block: 0 1rem; }
+.grc-services-grid a { color: #59451f; text-decoration: underline; text-underline-offset: .2em; }
+.grc-process { margin-block-start: 1.25rem; padding: clamp(1rem, 4vw, 2rem); border-radius: 1rem; background: #fff; border: 1px solid #e1ddd0; }
+.grc-process ol { padding-inline-start: 1.5rem; margin-block: 0 1rem; }
