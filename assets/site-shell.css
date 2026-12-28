@@ -73,3 +73,22 @@ body.editorial .toc { top: calc(var(--site-header-height) + 1rem); max-height: c
 body[data-section="blog"] .nav a[href="/blog/"] { color: var(--olive2); text-decoration: underline; text-underline-offset: .24em; }
 @media (max-width: 620px) { :root { --site-header-height: 73px; } }
 @media (max-width: 760px) { body.editorial .toc { max-height: none; } }
+
+@media (max-width: 950px) {
+  body.editorial .nav { z-index: 120; background: #fff; }
+  body.editorial .nav-inner { min-width: 0; gap: .65rem; }
+  body.editorial .nav .brand { min-width: 0; white-space: normal; line-height: 1.35; }
+  body.editorial .nav .brand img { flex: 0 0 auto; }
+  body.editorial .nav .menu-btn {
+    display: grid;
+    place-items: center;
+    flex: 0 0 44px;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--line);
+    border-radius: .55rem;
+    background: #f5f2ed;
+  }
+  body.editorial .nav .menu-btn svg { display: block; }
+}
