@@ -83,12 +83,28 @@ th { background: #e7ebdf; }
 .post-contact a { display: inline-block; padding: .65rem 1rem; border-radius: .5rem; background: #30281c; color: #fff; text-decoration: none; }
 .post-contact a:hover, .post-contact a:focus-visible { text-decoration: underline; }
 
+.card-copy .article-card-phone,
 .post-head .article-title-phone {
-  display: block;
-  width: fit-content;
-  margin-block-start: .55rem;
-  font-size: clamp(1rem, 2vw, 1.25rem);
-  color: #654c29;
-  text-decoration: underline;
-  text-underline-offset: .2em;
+  display: inline-flex;
+  align-items: center;
+  min-height: 2rem;
+  max-width: 100%;
+  padding: .1rem .6rem;
+  border: 1px solid #e5d7bb;
+  border-radius: .45rem;
+  background: #f6efe1;
+  color: #59411f;
+  font-weight: 700;
+  line-height: 1.35;
+  text-decoration: none;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
 }
+.card-copy .article-card-phone { margin-block: .1rem .55rem; font-size: .875rem; }
+.post-head .article-title-phone {
+  margin-inline-start: .25em;
+  vertical-align: middle;
+  font-size: clamp(1rem, 2.5vw, 1.35rem);
+}
+.card-copy .article-card-phone:hover,
+.post-head .article-title-phone:hover { text-decoration: underline; }
